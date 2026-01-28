@@ -1,0 +1,25 @@
+# LibreTranslate Modelle und Daten
+libretranslate_data/
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtuelle Umgebungen
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
